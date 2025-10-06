@@ -1,0 +1,55 @@
+/* Funny and modern bounce-in animation for form fields */
+.signup-form .animated-field {
+  opacity: 0;
+  transform: scale(0.7) rotate(-10deg) translateY(40px);
+  animation: bounceInFunny 0.7s cubic-bezier(.68,-0.55,.27,1.55) forwards;
+}
+.signup-form .animated-field:nth-child(1) { animation-delay: 0.1s; }
+.signup-form .animated-field:nth-child(2) { animation-delay: 0.2s; }
+.signup-form .animated-field:nth-child(3) { animation-delay: 0.3s; }
+.signup-form .animated-field:nth-child(4) { animation-delay: 0.4s; }
+.signup-form .animated-field:nth-child(5) { animation-delay: 0.5s; }
+.signup-form .animated-field:nth-child(6) { animation-delay: 0.6s; }
+.signup-form .animated-field:nth-child(7) { animation-delay: 0.7s; }
+.signup-form .animated-field:nth-child(8) { animation-delay: 0.8s; }
+.signup-form .animated-field:nth-child(9) { animation-delay: 0.9s; }
+.signup-form .animated-field:nth-child(10) { animation-delay: 1.0s; }
+@keyframes bounceInFunny {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) rotate(-10deg) translateY(40px);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.1) rotate(7deg) translateY(-10px);
+  }
+  80% {
+    transform: scale(0.95) rotate(-3deg) translateY(3px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg) translateY(0);
+  }
+}
+
+/* Animate the whole signup-main container in */
+.signup-main {
+  animation: pageFadeIn 1.2s cubic-bezier(.68,-0.55,.27,1.55) both;
+}
+@keyframes pageFadeIn {
+  0% {
+    opacity: 0;
+    filter: blur(12px);
+    transform: scale(0.97) translateY(40px) skewY(-2deg);
+  }
+  60% {
+    opacity: 1;
+    filter: blur(0.5px);
+    transform: scale(1.03) translateY(-8px) skewY(1deg);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: scale(1) translateY(0) skewY(0);
+  }
+}

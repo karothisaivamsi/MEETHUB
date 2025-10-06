@@ -1,0 +1,47 @@
+/* anim.css - Animations for MEETHUB homepage */
+.animated-header {
+  animation: fadeSlideDown 1.2s cubic-bezier(.68,-0.55,.27,1.55) both;
+}
+.animated-logo {
+  animation: popIn 1.1s 0.2s cubic-bezier(.68,-0.55,.27,1.55) both;
+}
+.animated-navbar {
+  animation: fadeInLeft 1.1s 0.4s cubic-bezier(.68,-0.55,.27,1.55) both;
+}
+.animated-main {
+  animation: fadeIn 1.2s 0.5s cubic-bezier(.68,-0.55,.27,1.55) both;
+}
+.animated-hero {
+  animation: popIn 1.2s 0.7s cubic-bezier(.68,-0.55,.27,1.55) both;
+}
+.animated-cabin {
+  animation: floatCabin 6s ease-in-out infinite alternate;
+}
+.animated-footer {
+  animation: fadeSlideUp 1.2s 0.7s cubic-bezier(.68,-0.55,.27,1.55) both;
+}
+@keyframes fadeSlideDown {
+  0% { opacity: 0; transform: translateY(-40px) scale(0.98); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes fadeSlideUp {
+  0% { opacity: 0; transform: translateY(40px) scale(0.98); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes fadeInLeft {
+  0% { opacity: 0; transform: translateX(-40px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.7) rotate(-8deg); }
+  60% { opacity: 1; transform: scale(1.1) rotate(6deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0); }
+}
+@keyframes floatCabin {
+  0% { transform: translateY(0) scale(1); }
+  100% { transform: translateY(-18px) scale(1.03); }
+}

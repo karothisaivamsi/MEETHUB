@@ -1,0 +1,128 @@
+/* index.css - Shared styles for MEETHUB */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: #f6f7fb;
+  overflow-x: hidden;
+}
+.main-header {
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 2.5vw 1.2rem 2vw;
+  background: rgba(255,255,255,0.92);
+  box-shadow: 0 2px 16px rgba(79,70,229,0.07);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.logo-img {
+  height: 48px;
+  width: auto;
+}
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4F46E5;
+  letter-spacing: 2px;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2.2rem;
+  margin: 0;
+  padding: 0;
+}
+.navbar a {
+  text-decoration: none;
+  color: #222;
+  font-size: 1.08rem;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.2s;
+}
+.navbar a:hover {
+  color: #4F46E5;
+}
+.nav-hover-content {
+  display: none;
+  position: absolute;
+  top: 2.2rem;
+  left: 0;
+  background: #fff;
+  border-radius: 0.7rem;
+  box-shadow: 0 4px 24px rgba(79,70,229,0.13);
+  padding: 1rem 1.5rem;
+  min-width: 220px;
+  z-index: 100;
+  animation: fadeIn 0.4s;
+}
+.nav-item:hover .nav-hover-content {
+  display: block;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.main-content {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1rem 1rem 1rem;
+}
+.hero-section {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+.hero-section h1 {
+  font-size: 2.7rem;
+  color: #4F46E5;
+  margin-bottom: 0.7rem;
+  letter-spacing: 2px;
+}
+.hero-section p {
+  font-size: 1.2rem;
+  color: #444;
+  margin-bottom: 2.2rem;
+}
+.cabin-img {
+  width: 90vw;
+  max-width: 700px;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 32px rgba(79,70,229,0.13);
+  margin-bottom: 2.5rem;
+}
+.main-footer {
+  width: 100vw;
+  text-align: center;
+  padding: 1.2rem 0;
+  background: rgba(255,255,255,0.92);
+  color: #4F46E5;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 -2px 16px rgba(79,70,229,0.07);
+}
+@media (max-width: 700px) {
+  .main-header, .main-footer {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  .cabin-img {
+    width: 99vw;
+    max-width: 99vw;
+  }
+}

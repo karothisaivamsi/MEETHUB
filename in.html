@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How We Work</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #333;
+  }
+
+  .how-we-work {
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .how-we-work h2 {
+    color: #9a1d3f;
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  .timeline {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    top: 120px;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background: #9a1d3f;
+    border-radius: 8px;
+    z-index: 0;
+  }
+
+  .step {
+    position: relative;
+    text-align: center;
+    flex: 1;
+    min-width: 180px;
+    padding: 20px;
+    z-index: 1;
+  }
+
+  .step-number {
+    background: #9a1d3f;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    display: inline-block;
+    margin-bottom: 15px;
+  }
+
+  .icon {
+    background: #9a1d3f;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: white;
+  }
+
+  .step h3 {
+    color: #9a1d3f;
+    margin: 10px 0;
+  }
+
+  .step p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 768px) {
+    .timeline {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .timeline::before {
+      display: none;
+    }
+
+    .step {
+      margin-bottom: 30px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<section class="how-we-work">
+  <h2>How We Work ?</h2>
+  <div class="timeline">
+    <div class="step">
+      <div class="icon">🎯</div>
+      <h3>Discovery & Strategy</h3>
+      <p>We begin by understanding your business objectives, target users, and specific requirements. This helps us define a clear project roadmap and align on goals.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">1</div>
+      <div class="icon">🎨</div>
+      <h3>Planning & Architecture</h3>
+      <p>Our creative designers transform ideas into intuitive, We lay down the technical foundation using the latest tools and best practices to ensure scalability, performance, and future-readiness.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">2</div>
+      <div class="icon">💻</div>
+      <h3>Development</h3>
+      <p>Our skilled developers build robust, secure, and efficient mobile apps, websites, or custom software tailored to your unique needs.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="icon">📋</div>
+      <h3>Testing</h3>
+      <p>Before launch, our QA experts rigorously test the solution across platforms and devices to ensure flawless performance and reliability.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">4</div>
+      <div class="icon">📦</div>
+      <h3>Deployment & Support</h3>
+      <p>We launch your product with confidence and provide ongoing maintenance to keep it optimized, secure, and up-to-date.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

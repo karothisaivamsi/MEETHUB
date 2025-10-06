@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100vw;
+  background: url('../assets/signup.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Montserrat', Arial, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+/* Animated gradient overlay on top of background image */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(120deg, #4F46E5 0%, #FF0096 100%, #00FFD0 70%);
+  opacity: 0.22;
+  filter: blur(8px);
+  background-size: 200% 200%;
+  animation: gradientMove 16s ease-in-out infinite alternate;
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+/* Ensure content is above overlay */
+.signup-main, .signup-header, .footer {
+  position: relative;
+  z-index: 1;
+}
+/* Animated shapes styles */
+.animated-shape {
+  position: fixed;
+  border-radius: 50%;
+  opacity: 0.13;
+  pointer-events: none;
+  z-index: 0;
+  animation: floatShape 18s ease-in-out infinite alternate;
+}
+.shape1 {
+  width: 180px;
+  height: 180px;
+  background: #4F46E5;
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
+}
+.shape2 {
+  width: 120px;
+  height: 120px;
+  background: #FF0096;
+  top: 60%;
+  left: 80%;
+  animation-delay: 4s;
+}
+.shape3 {
+  width: 90px;
+  height: 90px;
+  background: #00FFD0;
+  top: 80%;
+  left: 20%;
+  animation-delay: 8s;
+}
+@keyframes floatShape {
+  0% { transform: translateY(0) scale(1);}
+  100% { transform: translateY(-40px) scale(1.12);}
+}
